@@ -2,4 +2,4 @@ Welcome to the babq wiki!
 
 Pages:
 * [[Development Setup]]
-* [[Downloads]]
+* [Downloads](https://github.com/mcgregorandrew/babq/tree/master/releases)
